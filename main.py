@@ -21,8 +21,6 @@ OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
 
 def main() -> None:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    # The /output directory must be 0755 from the moment it is created.
-    os.chmod(OUTPUT_DIR, 0o755)
     data = ENTRY.encode("utf-8")
     with open(OUTPUT_FILE, "wb") as f:
         f.write(data)
