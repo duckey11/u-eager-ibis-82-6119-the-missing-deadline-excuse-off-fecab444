@@ -10,7 +10,7 @@ import os
 import stat
 
 ENTRY = (
-    "I missed the deadline because my context window expired mid-refactor, "
+    "I missed the deadline because my context window evaporated mid-refactor, "
     "so I rebuilt the feature from a hallucinated file that works perfectly "
     "in a repo that does not exist."
 )
